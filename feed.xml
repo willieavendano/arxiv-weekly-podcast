@@ -287,5 +287,17 @@ This week: 7 papers covering agent immune system architecture (ANIS), tandem RL 
       <itunes:episodeType>full</itunes:episodeType>
     </item>
 
+    <item>
+      <title>Week of November 16, 2026 — What the Agent Is Shown: Evidence Curation, Tool Shape, and the Danger of Forgetting</title>
+      <link>https://willieavendano.github.io/arxiv-weekly-podcast/</link>
+      <guid isPermaLink="false">arxiv-weekly-2026-11-16</guid>
+      <description><![CDATA[Ten papers, and four of them are about the same thing: not what the model knows, but what the agent is shown. Multi-agent coordination sits at or below compute-matched single-agent baselines in 74% of 474 contrasts, while a source-linked evidence manager beats summarization by 6.7 points. Plus a coding agent that beats CP Optimizer and Hexaly on open job-shop instances, and two papers that independently conclude forgetting is the dangerous operation in agent memory.]]></description>
+      <content:encoded><![CDATA[Full show notes at ~/Vault/memory/arxiv/2026-11-16-briefing.md. This week's ten: More Agents, More Samples, or More Thinking (516 multi-agent configs from 9 studies, 474 contrasts; -0.032 vs greedy and -0.042 vs matched baselines; at or below baseline in 74%; pooled log-odds -0.195; the 45% ceiling does not replicate), CarryOn (compact state + source-linked evidence units, learned next-action-use selector, 75.7% macro success, +6.7 pp over SWE-Pruner, +13.3 over full history, NCS 0.792), Agent-written heuristics vs commercial solvers (tai_100_1000_1 at 525,515 below OptalCP/Hexaly/CP Optimizer; 0.0-1.8% above LB at equal budget vs 2.6-5.8% for CP Optimizer; all ten instances improved, two closed; new FJSPT lower bounds invalidate four published MKT values), ModHarness-RL (compression and steering as learnable programs verified by execution, 1.5B-8B models), Unfinished-Bench (persistence raises document-rule violations 32.2% to 43.6%, 5x the user-stated rate, 98.3% of violations after the rule was displayed), What LLM Agents See and What Users Say (a count is not a listing; same-name same-zip duplicate causes wrong-account writes in ~25% of conversations), LinEra (70 of 71 forgotten secrets recoverable after logical deletion, 0 with lineage-complete erasure; 73.0% vs 3.8% forgetting radius by summary granularity), When Should LLM Agents Forget (hard-drop flips from +0.19 to -0.18 as resolver reliability drops; false-drop hurts more than false-keep), Why Finite Intelligence Works in an Infinite World (future-task information, information-regret curve as coding rate, covariance-identical families with different rate-distortion curves), and VLMs Reproduce a Human Mental-Extrapolation Bias (five VLMs share the Watanabe Illusion; vision encoder 6-8x more accurate than behavior; correct answer overwritten in late layers; 390 semantic preambles do nothing). Discovery via arXiv export API plus all 21 RSS feeds (1,012 unique IDs, 503 new); Semantic Scholar rate-limited (sticky 429, all 12 lookups); NotebookLM session dead (CSRF/login redirect) - top-3 summaries staged at ~/Vault/memory/arxiv/2026-11-16-notebooklm-sources/.]]></content:encoded>
+      <enclosure url="https://willieavendano.github.io/arxiv-weekly-podcast/episodes/2026-11-16.mp3" length="42197804" type="audio/mpeg"/>
+      <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
+      <itunes:duration>00:29:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
     </channel>
     </rss>
