@@ -299,5 +299,17 @@ This week: 7 papers covering agent immune system architecture (ANIS), tandem RL 
       <itunes:episodeType>full</itunes:episodeType>
     </item>
 
+    <item>
+      <title>Week of November 23, 2026 — The Harness Is the Attack Surface</title>
+      <link>https://willieavendano.github.io/arxiv-weekly-podcast/</link>
+      <guid isPermaLink="false">arxiv-weekly-2026-11-23</guid>
+      <description><![CDATA[Eight papers, and five of them are about the layer between the model and the world. HookEvo evolves an agent's plugins by rewriting handlers and the state they share — 95.41% ALFWorld on a frozen 4B executor. SplitBench shows nine of ten popular agent benchmarks were gameable and blocks 75% of the attacks, while native graders accepted 230 of 429. GRAFT hijacks tool arguments through MCP tool descriptions alone at 95.32% success, undetected by five filters. Plus 54.5% of real agent skills that touch personal data leak beyond their stated task, and a second AI brainstorming partner that lowered human idea output.]]></description>
+      <content:encoded><![CDATA[Full show notes at ~/Vault/memory/arxiv/2026-11-23-briefing.md. This week's eight: HookEvo (coordinated edits to plugin handlers and shared episode state; frozen Qwen3-4B reaches 95.41% ALFWorld, 70.56% DBBench, 48.17% WebShop, 41.67% OSBench vs Life-Harness 88.07/65.00/45.50/39.60; A-to-C edit scope gains +25.91 pts for Sol, +7.24 Luna, +5.75 Terra), Who Grades the Agent / SplitBench (180 of 202 tasks from Terminal-Bench 2.0 and DeepSWE v1.1 converted at ~$10/task, 98.7% agreement with native graders, 75% of worst-case attacks blocked, 429 attacks: 230 accepted natively vs 0), GRAFT tool-metadata poisoning (95.32% ASR on MSB unchanged after all five filters, MCPTox 88.0% greedy / 83.6% at T=0.7, ~1,227 calls per attack), SkillPrivus (726 marketplace skills, 563 handle personal data, 54.5% flag a violation, 83.2% agreement with blind annotators), CoEvoBench (five domains, 24h budget, strongest researcher closes >4/5 of the gap, succeeds on interaction tasks, rarely on long-horizon coding), Model Carving (learnable gates delete sublayers during training; 1.7x compute advantage from 140M to 2.7B), Adding One More Agent (N=168; two-AI rooms raise total ideas but cut human-authored ones; average-calibrated single agent produces the most), The Rise of Agents and the Human Labor Market (2 quadrillion OpenRouter tokens, 34.8M postings; +1 SD agentic beta predicts -2.11% posting growth at 6 months, -3.20% at 9; Claude Code 2.0 event study -4.73%). Discovery via arXiv export API plus all 21 RSS feeds (1,198 unique IDs, 509 new); Semantic Scholar rate-limited (sticky 429, all 10 lookups); NotebookLM session dead (CSRF/login redirect) — top-3 summaries staged at ~/Vault/memory/arxiv/2026-11-23-notebooklm-sources/.]]></content:encoded>
+      <enclosure url="https://willieavendano.github.io/arxiv-weekly-podcast/episodes/2026-11-23.mp3" length="41680556" type="audio/mpeg"/>
+      <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
+      <itunes:duration>00:28:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
     </channel>
     </rss>
